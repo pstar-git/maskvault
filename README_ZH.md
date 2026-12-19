@@ -12,6 +12,23 @@
 
 ---
 
+## 实机效果预览
+
+![MaskVault 实时本地脱敏工作台](./docs/assets/demo-mask-workbench.png)
+
+<details>
+<summary>展开查看更多实机截图：AI 回复一键还原 &amp; CLI / MCP 接入面板</summary>
+
+#### AI 回复一键精准还原
+![MaskVault AI 回复一键还原](./docs/assets/demo-one-click-restore.png)
+
+#### CLI 管道与零依赖 MCP 隐私防火墙
+![MaskVault CLI 与 MCP 接入指南](./docs/assets/demo-cli-mcp-quickstart.png)
+
+</details>
+
+---
+
 ## 为什么做 MaskVault？
 
 当你把合同、财务/HR 表格、`.env` 配置或生产报错日志交给 ChatGPT、Claude、DeepSeek、Kimi 或 AI 编程工具（Claude Code / Cursor / OpenCode）时，往往面临两难：

@@ -12,6 +12,23 @@
 
 ---
 
+## Live Workbench Preview
+
+![MaskVault Real-Time Local Masking Workbench](./docs/assets/demo-mask-workbench.png)
+
+<details>
+<summary>More screenshots: One-Click AI Reply Restore &amp; CLI / MCP Quickstart</summary>
+
+#### One-Click AI Reply Restore
+![MaskVault One-Click Restore](./docs/assets/demo-one-click-restore.png)
+
+#### CLI Pipeline &amp; Zero-Dependency MCP Privacy Firewall
+![MaskVault CLI and MCP Quickstart](./docs/assets/demo-cli-mcp-quickstart.png)
+
+</details>
+
+---
+
 ## Why MaskVault?
 
 Every time you paste a contract, payroll CSV, `.env` file, or production stack trace into ChatGPT, Claude, DeepSeek, or an AI coding agent, you face an ugly tradeoff:

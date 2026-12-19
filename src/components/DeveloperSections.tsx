@@ -124,7 +124,7 @@ export const DeveloperSections: React.FC<DeveloperSectionsProps> = ({ t }) => {
                 </button>
               </div>
               <p className="mt-2.5 text-[13px] text-[#555452]">{t.cliCardDesc}</p>
-              <pre className="mt-4 overflow-x-auto rounded-lg border border-[#EAEAEA] bg-[#F7F6F3] p-4 font-mono-code text-[12px] leading-[1.65] text-[#2F3437]">
+              <pre className="mt-4 overflow-x-auto rounded-lg border border-[#EAEAEA] bg-[#F7F6F3] p-4 font-mono-code text-[11.2px] leading-[1.65] text-[#2F3437]">
                 {CLI_SNIPPET}
               </pre>
             </div>
