@@ -3,11 +3,12 @@
 **Local-First AI Privacy Firewall — Web Workbench + Unix CLI + CI Secret Scanner + Zero-Dependency MCP Server.**
 
 [![CI](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml/badge.svg)](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/maskvault?color=111111)](https://www.npmjs.com/package/maskvault)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![Zero Upload](https://img.shields.io/badge/Privacy-Zero_Upload_Local_Only-346538.svg)](#verifiable-zero-upload-privacy)
 [![MCP Ready](https://img.shields.io/badge/MCP-Stdio_Privacy_Firewall-1F6C9F.svg)](#mcp-privacy-firewall-server)
 
-**[Live Web Workbench (Zero-Upload Demo)](https://pstar-git.github.io/maskvault/)** · **[中文文档 (README_ZH.md)](./README_ZH.md)**
+**[Live Web Workbench (Zero-Upload Demo)](https://pstar-git.github.io/maskvault/)** · **[npm Package](https://www.npmjs.com/package/maskvault)** · **[中文文档 (README_ZH.md)](./README_ZH.md)**
 
 ---
 
@@ -40,18 +41,19 @@ flowchart LR
 - **Anti-shoulder-surf Session Vault**: Blurred original values by default, JSON export/import for multi-day workflows, full English/Chinese UI.
 
 ### 2. Unix CLI Pipeline & CI Secret Gate
+Run instantly with zero installation (`npx maskvault`) or install globally (`npm i -g maskvault`, 24KB zero dependencies):
 ```bash
 # Mask production logs via stdin/stdout and persist a local mapping vault
-cat prod.log | maskvault mask --vault ./session.vault.json --preset developer
+cat prod.log | npx maskvault mask --vault ./session.vault.json --preset developer
 
 # Restore an AI-generated debugging report or revised contract
-maskvault restore ai-reply.md --vault ./session.vault.json --out final.md
+npx maskvault restore ai-reply.md --vault ./session.vault.json --out final.md
 
 # Add custom sensitive terms with independent numbered tags
-maskvault mask contract.txt --vault ./deal.vault.json --term "Hannah Miller:PERSON" --term "Project Northstar:PROJECT"
+npx maskvault mask contract.txt --vault ./deal.vault.json --term "Hannah Miller:PERSON" --term "Project Northstar:PROJECT"
 
 # Audit a repository in CI or git pre-commit (exits with code 2 on findings; prints redacted previews only)
-maskvault scan ./src --preset developer --fail-on-hit
+npx maskvault scan ./src --preset developer --fail-on-hit
 ```
 
 ### 3. Local MCP Privacy Firewall Server (Zero Runtime Dependencies)
@@ -62,9 +64,10 @@ Add to your MCP config (`claude_desktop_config.json`, `.cursor/mcp.json`, etc.):
 {
   "mcpServers": {
     "maskvault": {
-      "command": "node",
+      "command": "npx",
       "args": [
-        "/absolute/path/to/maskvault/dist-cli/cli/index.js",
+        "-y",
+        "maskvault",
         "mcp",
         "--root",
         ".",

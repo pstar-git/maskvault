@@ -3,11 +3,12 @@
 **开源本地 AI 隐私防火墙 — Web 工作台 + Unix CLI 管道 + CI 密钥漏扫门禁 + 零依赖本地 MCP Server。**
 
 [![CI](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml/badge.svg)](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/maskvault?color=111111)](https://www.npmjs.com/package/maskvault)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![Zero Upload](https://img.shields.io/badge/Privacy-0上传_纯本地运行-346538.svg)](#离线零上传可自证)
 [![MCP Ready](https://img.shields.io/badge/MCP-本地隐私防火墙-1F6C9F.svg)](#3-本地-mcp-隐私防火墙服务端零外部依赖)
 
-**[在线 Web 工作台体验（0 上传断网可用）](https://pstar-git.github.io/maskvault/)** · **[English README](./README.md)**
+**[在线 Web 工作台体验（0 上传断网可用）](https://pstar-git.github.io/maskvault/)** · **[npm 官方包](https://www.npmjs.com/package/maskvault)** · **[English README](./README.md)**
 
 ---
 
@@ -40,18 +41,19 @@ flowchart LR
 - **防窥映射保险箱**：默认高斯模糊遮挡原始敏感值，支持 Vault JSON 导出/导入，完整中英双语切换。
 
 ### 2. 终端 CLI 管道与 CI 密钥门禁
+免安装一行即用（`npx maskvault`，仅 24KB 零依赖），或全局安装（`npm i -g maskvault`）：
 ```bash
 # 管道式脱敏生产日志并持久化本地映射表
-cat prod.log | maskvault mask --vault ./session.vault.json --preset developer
+cat prod.log | npx maskvault mask --vault ./session.vault.json --preset developer
 
 # 一键还原 AI 给出的排错报告或修订合同
-maskvault restore ai-reply.md --vault ./session.vault.json --out final.md
+npx maskvault restore ai-reply.md --vault ./session.vault.json --out final.md
 
 # 自定义敏感词并按标签独立编号（[PERSON_1], [PROJECT_1]）
-maskvault mask contract.txt --vault ./deal.vault.json --term "林致远:PERSON" --term "北极星项目:PROJECT"
+npx maskvault mask contract.txt --vault ./deal.vault.json --term "林致远:PERSON" --term "北极星项目:PROJECT"
 
 # 目录级密钥与 PII 漏扫（CI / git pre-commit 命中直接以状态码 2 阻断，且仅输出星号预览）
-maskvault scan ./src --preset developer --fail-on-hit
+npx maskvault scan ./src --preset developer --fail-on-hit
 ```
 
 ### 3. 本地 MCP 隐私防火墙服务端（零外部依赖）
@@ -62,9 +64,10 @@ MCP 配置示例（`claude_desktop_config.json` / `.cursor/mcp.json`）：
 {
   "mcpServers": {
     "maskvault": {
-      "command": "node",
+      "command": "npx",
       "args": [
-        "/absolute/path/to/maskvault/dist-cli/cli/index.js",
+        "-y",
+        "maskvault",
         "mcp",
         "--root",
         ".",
