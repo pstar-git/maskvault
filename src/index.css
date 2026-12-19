@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FBFBFA;
+  --bg-subtle: #F7F6F3;
+  --bg-surface: #FFFFFF;
+  --border-hairline: #EAEAEA;
+  --text-primary: #111111;
+  --text-body: #2F3437;
+  --text-muted: #787774;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-body);
+    font-family: 'SF Pro Display', 'Geist Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    line-height: 1.6;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', 'Georgia', 'Songti SC', 'Noto Serif SC', 'STSong', serif;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.font-mono-code {
+  font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px;
+}
+
+.subtle-card {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px;
+}
+
+.btn-primary {
+  background-color: #111111;
+  color: #FFFFFF;
+  border-radius: 6px;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #2E2E2E;
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #111111;
+  border: 1px solid #EAEAEA;
+  border-radius: 6px;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #F7F6F3;
+  border-color: #DCDCDC;
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+@keyframes gentleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: gentleFadeUp 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.bg-subtle-grid {
+  background-image: radial-gradient(rgba(17, 17, 17, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DCDCD8;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B7B2;
+}

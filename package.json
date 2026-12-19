@@ -1,0 +1,61 @@
+{
+  "name": "maskvault",
+  "version": "1.0.0",
+  "description": "Local-first AI privacy firewall — Web workbench, CLI pipeline, directory secret scanner, and zero-dependency MCP server with deterministic reversible masking.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "ai-privacy",
+    "pii-redaction",
+    "mcp-server",
+    "model-context-protocol",
+    "secret-scanner",
+    "local-first",
+    "cli",
+    "chatgpt",
+    "claude-code",
+    "cursor",
+    "deepseek"
+  ],
+  "bin": {
+    "maskvault": "./dist-cli/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist-cli/core/index.d.ts",
+      "import": "./dist-cli/core/index.js"
+    }
+  },
+  "files": [
+    "dist-cli",
+    "README.md",
+    "README_ZH.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:web && npm run build:cli",
+    "build:web": "tsc -p tsconfig.app.json --noEmit && vite build",
+    "build:cli": "tsc -p tsconfig.cli.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview",
+    "mcp": "node dist-cli/cli/index.js mcp"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}
