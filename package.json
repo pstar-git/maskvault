@@ -4,6 +4,14 @@
   "description": "Local-first AI privacy firewall — Web workbench, CLI pipeline, directory secret scanner, and zero-dependency MCP server with deterministic reversible masking.",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://pstar-git.github.io/maskvault/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pstar-git/maskvault.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pstar-git/maskvault/issues"
+  },
   "keywords": [
     "ai-privacy",
     "pii-redaction",

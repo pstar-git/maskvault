@@ -2,11 +2,12 @@
 
 **Local-First AI Privacy Firewall — Web Workbench + Unix CLI + CI Secret Scanner + Zero-Dependency MCP Server.**
 
+[![CI](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml/badge.svg)](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![Zero Upload](https://img.shields.io/badge/Privacy-Zero_Upload_Local_Only-346538.svg)](#verifiable-zero-upload-privacy)
 [![MCP Ready](https://img.shields.io/badge/MCP-Stdio_Privacy_Firewall-1F6C9F.svg)](#mcp-privacy-firewall-server)
 
-[中文文档 (README_ZH.md)](./README_ZH.md)
+**[Live Web Workbench (Zero-Upload Demo)](https://pstar-git.github.io/maskvault/)** · **[中文文档 (README_ZH.md)](./README_ZH.md)**
 
 ---
 
@@ -109,7 +110,7 @@ MaskVault pairs curated patterns with mathematical validators so ordinary order 
 ## Quick Start (Local Development)
 
 ```bash
-git clone https://github.com/<your-username>/maskvault.git
+git clone https://github.com/pstar-git/maskvault.git
 cd maskvault
 npm install
 

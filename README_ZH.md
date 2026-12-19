@@ -2,11 +2,12 @@
 
 **开源本地 AI 隐私防火墙 — Web 工作台 + Unix CLI 管道 + CI 密钥漏扫门禁 + 零依赖本地 MCP Server。**
 
+[![CI](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml/badge.svg)](https://github.com/pstar-git/maskvault/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![Zero Upload](https://img.shields.io/badge/Privacy-0上传_纯本地运行-346538.svg)](#离线零上传可自证)
 [![MCP Ready](https://img.shields.io/badge/MCP-本地隐私防火墙-1F6C9F.svg)](#3-本地-mcp-隐私防火墙服务端零外部依赖)
 
-[English README](./README.md)
+**[在线 Web 工作台体验（0 上传断网可用）](https://pstar-git.github.io/maskvault/)** · **[English README](./README.md)**
 
 ---
 
@@ -102,7 +103,7 @@ MCP 配置示例（`claude_desktop_config.json` / `.cursor/mcp.json`）：
 ## 本地运行与测试
 
 ```bash
-git clone https://github.com/<你的用户名>/maskvault.git
+git clone https://github.com/pstar-git/maskvault.git
 cd maskvault
 npm install
 

@@ -289,11 +289,13 @@ export function App() {
             </button>
 
             <a
-              href="#cli-mcp"
+              href="https://github.com/pstar-git/maskvault"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hidden items-center gap-1.5 rounded-full border border-[#EAEAEA] bg-[#F7F6F3] px-3 py-1 font-mono-code text-[11px] font-medium text-[#2F3437] transition-colors hover:bg-[#EFEFED] sm:inline-flex"
             >
               <TerminalWindow size={13} weight="bold" />
-              <span>{t.ossBadge}</span>
+              <span>GitHub · {t.ossBadge}</span>
             </a>
 
             <button
