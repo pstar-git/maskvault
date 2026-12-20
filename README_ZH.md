@@ -153,4 +153,6 @@ maskvault --help
 
 ## 开源协议
 
-基于 [MIT License](./LICENSE) 开源，欢迎 Star、Fork 与 PR。
+基于 [MIT License](./LICENSE) 开源，欢迎 Star、Fork 与 PR。贡献指南请见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+
+- MCP 目录与在线调试：可在 [Glama MCP Server Directory](https://glama.ai/mcp/servers/pstar-git/maskvault) 查看工具列表与质量评分，或通过 [Glama MCP Inspector](https://glama.ai/mcp/inspector) 在线测试。

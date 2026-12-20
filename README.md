@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111.svg)](LICENSE)
 [![Zero Upload](https://img.shields.io/badge/Privacy-Zero_Upload_Local_Only-346538.svg)](#verifiable-zero-upload-privacy)
 [![MCP Ready](https://img.shields.io/badge/MCP-Stdio_Privacy_Firewall-1F6C9F.svg)](#mcp-privacy-firewall-server)
+[![Glama MCP Server](https://glama.ai/mcp/servers/pstar-git/maskvault/badges/score.svg)](https://glama.ai/mcp/servers/pstar-git/maskvault)
 
 **[Live Web Workbench (Zero-Upload Demo)](https://pstar-git.github.io/maskvault/)** · **[npm Package](https://www.npmjs.com/package/maskvault)** · **[中文文档 (README_ZH.md)](./README_ZH.md)**
 
@@ -104,6 +105,15 @@ Add to your MCP config (`claude_desktop_config.json`, `.cursor/mcp.json`, etc.):
 | `mask_text` | Masks arbitrary text snippets and updates the local session vault. |
 | `restore_text` | Resolves placeholders in text back to original values from the session vault. |
 | `scan_directory` | Audits a directory for leaked keys/PII and returns only asterisk-redacted previews (`sk-p****ABCD`). |
+
+#### Try on Glama MCP Directory & Inspector
+You can also inspect MaskVault on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/pstar-git/maskvault) before installing it locally:
+- Browse all built-in MCP tools (`safe_read_file`, `safe_write_restored_file`, `mask_text`, `restore_text`, `scan_directory`) and check its quality score.
+- Test the server online with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/pstar-git/maskvault">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/pstar-git/maskvault/badge" alt="MaskVault MCP server" />
+</a>
 
 ---
 
