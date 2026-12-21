@@ -8,6 +8,8 @@
 [![Zero Upload](https://img.shields.io/badge/Privacy-0上传_纯本地运行-346538.svg)](#离线零上传可自证)
 [![MCP Ready](https://img.shields.io/badge/MCP-本地隐私防火墙-1F6C9F.svg)](#3-本地-mcp-隐私防火墙服务端零外部依赖)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pstar-git-maskvault-04a548c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pstar-git-maskvault-04a548c4)
+
 **[在线 Web 工作台体验（0 上传断网可用）](https://pstar-git.github.io/maskvault/)** · **[npm 官方包](https://www.npmjs.com/package/maskvault)** · **[English README](./README.md)**
 
 ---
