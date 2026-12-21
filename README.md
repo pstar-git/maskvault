@@ -9,6 +9,8 @@
 [![MCP Ready](https://img.shields.io/badge/MCP-Stdio_Privacy_Firewall-1F6C9F.svg)](#mcp-privacy-firewall-server)
 [![Glama MCP Server](https://glama.ai/mcp/servers/pstar-git/maskvault/badges/score.svg)](https://glama.ai/mcp/servers/pstar-git/maskvault)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pstar-git-maskvault-04a548c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pstar-git-maskvault-04a548c4)
+
 **[Live Web Workbench (Zero-Upload Demo)](https://pstar-git.github.io/maskvault/)** · **[npm Package](https://www.npmjs.com/package/maskvault)** · **[中文文档 (README_ZH.md)](./README_ZH.md)**
 
 ---
